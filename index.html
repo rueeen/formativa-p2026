@@ -5,40 +5,56 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Higiene Industrial Plus EIRP</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
   <!--Inicio Header-->
-  <nav>
-    <a href="#">
-      <img src="" alt="Logo EIRP+" />
-    </a>
+  <header>
 
-    <ul>
-      <li><a href="#">Inicio</a></li>
-      <li><a href="#">Nosotros</a></li>
-      <li><a href="#">Servicios</a></li>
-      <li><a href="#">Cobertura</a></li>
-      <li><a href="#">Contacto</a></li>
-    </ul>
+    <nav class="navbar contenedor">
+      <div class="navbar-logo">
+        <a href="#">
+          <img src="img/logo.png" alt="Logo EIRP+" />
+        </a>
+      </div>
 
-    <a href="#">Solicitar cotización</a>
-  </nav>
+      <div class="navbar-links">
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Nosotros</a></li>
+          <li><a href="#">Servicios</a></li>
+          <li><a href="#">Cobertura</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+      </div>
 
-  <p>Operación industrial continua</p>
+      <div class="navbar-boton">
+        <a href="#">Solicitar cotización</a>
+      </div>
+    </nav>
 
-  <h1>Higiene Industrial Plus EIRP</h1>
+    <div class="banner">
+      <div class="contenedor banner-info">
+        <p class="texto-amarillo">Operación industrial continua</p>
 
-  <h2>Soluciones limpias para obras seguras</h2>
+        <h1 class="texto-blanco">Higiene Industrial Plus EIRP</h1>
 
-  <p>
-    Limpieza, seguridad y energía para minería e industria, con respuesta
-    operativa 24/7 en el Norte Grande.
-  </p>
+        <h2 class="texto-verde">Soluciones limpias para obras seguras</h2>
 
-  <a href="#">Solicitar cotización</a>
-  <a href="#">Ver servicios</a>
-  <!--Fin Header-->
+        <p class="texto-blanco">
+          Limpieza, seguridad y energía para minería e industria, con respuesta
+          operativa 24/7 en el Norte Grande.
+        </p>
+
+        <div>
+          <a class="boton" href="#">Solicitar cotización</a>
+          <a class="boton-blanco" href="#">Ver servicios</a>
+        </div>
+      </div>
+    </div>
+    <!--Fin Header-->
+  </header>
 
   <!--Inicio nosotros-->
   <p>Nosotros</p>
@@ -177,49 +193,61 @@
   <!--Fin Cobertura-->
 
   <!--Inicio contacto-->
-  <p>Contacto</p>
+  <main>
+    <article class="contacto contenedor">
+      <section>
+        <p class="texto-amarillo">Contacto</p>
 
-  <h2>Solicita una cotización</h2>
+        <h2 class="texto-azul">Solicita una cotización</h2>
 
-  <p>
-    Completa el formulario y cuéntanos qué tipo de servicio necesita tu
-    empresa.
-  </p>
+        <p>
+          Completa el formulario y cuéntanos qué tipo de servicio necesita tu
+          empresa.
+        </p>
 
-  <p><strong>Teléfono:</strong> (+56) 9 8835 5559</p>
-  <p><strong>Email:</strong> Empresas.higiene.eirp@gmail.com</p>
-  <p><strong>Dirección:</strong> José Antonio Aldunate 2811, Arica</p>
+        <div class="contacto-datos">
+          <p><strong>Teléfono:</strong> (+56) 9 8835 5559</p>
+          <p><strong>Email:</strong> Empresas.higiene.eirp@gmail.com</p>
+          <p><strong>Dirección:</strong> José Antonio Aldunate 2811, Arica</p>
+        </div>
+      </section>
 
-  <form>
-    <h3>Datos de contacto</h3>
+      <section>
+        <form class="formulario">
+          <h3 class="texto-azul">Datos de contacto</h3>
 
-    <div>
-      <label for="nombre">Nombre</label>
-      <input id="nombre" type="text" placeholder="Ingresa tu nombre" />
-    </div>
+          <div>
+            <label for="nombre">Nombre</label>
+            <input id="nombre" type="text" placeholder="Ingresa tu nombre" />
+          </div>
 
-    <div>
-      <label for="empresa">Empresa</label>
-      <input type="text" placeholder="Nombre de la empresa" />
-    </div>
+          <div>
+            <label for="empresa">Empresa</label>
+            <input type="text" placeholder="Nombre de la empresa" />
+          </div>
 
-    <div>
-      <label for="telefono">Teléfono</label>
-      <input type="tel" placeholder="Ej: +56 9 1234 5678" />
-    </div>
+          <div>
+            <label for="telefono">Teléfono</label>
+            <input type="tel" placeholder="Ej: +56 9 1234 5678" />
+          </div>
 
-    <div>
-      <label for="email">Correo electrónico</label>
-      <input type="email" placeholder="correo@empresa.cl" />
-    </div>
+          <div>
+            <label for="email">Correo electrónico</label>
+            <input type="email" placeholder="correo@empresa.cl" />
+          </div>
 
-    <div>
-      <label for="mensaje">Mensaje</label>
-      <textarea rows="5" placeholder="Describe tu requerimiento"></textarea>
-    </div>
+          <div>
+            <label for="mensaje">Mensaje</label>
+            <textarea rows="5" placeholder="Describe tu requerimiento"></textarea>
+          </div>
 
-    <button type="submit">Enviar solicitud</button>
-  </form>
+          <button class="boton m-2" type="submit">Enviar solicitud</button>
+        </form>
+      </section>
+      </form>
+    </article>
+
+  </main>
   <!--Fin contacto-->
 
   <!--Inicio footer-->
@@ -240,7 +268,6 @@
 
   <p>© 2026 Higiene Industrial Plus EIRP. Todos los derechos reservados.</p>
 
-  </footer>
   <!--Fin footer-->
 </body>
 
